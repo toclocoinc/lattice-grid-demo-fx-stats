@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-11-26T14:00:16.738Z",
-  "fetchedAtMs": 1795701616738,
+  "fetchedAt": "2026-11-27T13:59:11.874Z",
+  "fetchedAtMs": 1795787951875,
   "seconds": 1.4,
-  "bytes": 478466,
-  "days": 7144,
+  "bytes": 478534,
+  "days": 7145,
   "incompleteDays": 0,
   "base": "EUR",
   "symbols": [
@@ -13,7 +13,7 @@
     "USD"
   ],
   "oldest": "1999-01-04",
-  "newest": "2026-11-25",
+  "newest": "2026-11-26",
   "url": "https://api.frankfurter.dev/v1/1999-01-04..?base=EUR&symbols=USD,GBP,JPY,CHF",
   "source": "European Central Bank euro foreign exchange reference rates, served by Frankfurter",
   "sourceUrl": "https://frankfurter.dev",
